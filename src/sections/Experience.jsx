@@ -9,22 +9,13 @@ const experiences = [
   //   current: true,
   // },
   {
-    period: "June 2026 — August 2026",
-    role: "Frontend Engineer Intern",
-    company: "So so company",
+    period: "2026 — Present",
+    role: "Founding Team & Software Developer",
+    company: "WorknProof (worknproof.online)",
     description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
-    current: false,
-  },
-  {
-    period: "2025 - 2026",
-    role: "Junior Developer",
-    company: "GUGU",
-    description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
-    current: false,
+      "Building WorknProof as part of the founding team, leading full-stack software development for a private network matching investors and acquirers with vetted startups and businesses.",
+    technologies: ["React", "JavaScript", "Node.js", "Full-Stack"],
+    current: true,
   },
   {
     period: "2024 - Present",

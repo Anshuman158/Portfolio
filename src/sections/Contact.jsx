@@ -54,9 +54,19 @@ export const Contact = () => {
       const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       if (!serviceId || !templateId || !publicKey) {
-        throw new Error(
-          "EmailJS configuration is missing. Please check your environment variables."
+        const subject = encodeURIComponent(
+          `Portfolio Contact from ${formData.name}`
         );
+        const body = encodeURIComponent(
+          `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
+        );
+        window.location.href = `mailto:anshumankashyap158@gmail.com?subject=${subject}&body=${body}`;
+        setSubmitStatus({
+          type: "success",
+          message: "Opening your email client to send the message.",
+        });
+        setFormData({ name: "", email: "", message: "" });
+        return;
       }
 
       await emailjs.send(
